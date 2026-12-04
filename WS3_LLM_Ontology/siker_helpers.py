@@ -252,7 +252,7 @@ def load_pdf(path: str) -> str:
     return text
 
 
-def make_chunks(text: str, chunk_size: int = 500, overlap: int = 100) -> list[str]:
+def make_chunks(text: str, chunk_size: int = 700, overlap: int = 150) -> list[str]:
     """Split text into overlapping chunks of about `chunk_size` characters.
     Chunks end at word boundaries; neighbouring chunks share `overlap` characters."""
     words = re.sub(r"\s+", " ", text).strip().split(" ")
@@ -314,8 +314,7 @@ def build_vector_db(chunks: list[str], model_name: str = "all-MiniLM-L6-v2"):
     return db
 
 
-def search_pdf(db, question: str, k: int = 3, show_results: bool = True) -> list[str]:
-    """Find the k chunks whose meaning is closest to the question."""
+def _search(db, question: str, k: int = 3, show_results: bool = True) -> list[str]:
     res = db.query(query_texts=[question], n_results=k)
     docs, dists = res["documents"][0], res["distances"][0]
     if show_results:
@@ -326,6 +325,13 @@ def search_pdf(db, question: str, k: int = 3, show_results: bool = True) -> list
     return docs
 
 
+def search_pdf(db, question: str, k: int = 3, show_results: bool = True):
+    """Find the k chunks whose meaning is closest to the question.
+    Shows them; returns them only with show_results=False (so Colab doesn't print them twice)."""
+    docs = _search(db, question, k, show_results)
+    return None if show_results else docs
+
+
 PDF_RAG_SYSTEM = (
     "You are a helpful Ayurveda assistant. Answer the question using ONLY the context "
     "passages provided. If the context does not contain the answer, say "
@@ -333,14 +339,15 @@ PDF_RAG_SYSTEM = (
 )
 
 
-def ask_pdf(db, question: str, k: int = 3, show_steps: bool = True) -> str:
+def ask_pdf(db, question: str, k: int = 3, show_steps: bool = True):
     """PDF RAG: retrieve the k best chunks, add them to the prompt, and generate an answer."""
-    docs = search_pdf(db, question, k=k, show_results=show_steps)
+    docs = _search(db, question, k=k, show_results=show_steps)
     context = "\n\n".join(f"[Passage {i}] {d}" for i, d in enumerate(docs, 1))
     prompt = f"Context:\n{context}\n\nQuestion: {question}\nAnswer:"
     answer = ask_llm(prompt, system=PDF_RAG_SYSTEM, temperature=0.2)
     if show_steps:
         show(f"**Answer:** {answer}")
+        return None   # already shown; returning it would make Colab print it twice
     return answer
 
 
@@ -483,11 +490,10 @@ def _find_class(g, name):
                         + ", ".join(label(g, c) for c in _user_classes(g)))
 
 
-def show_items(g: Graph, class_name: str) -> list[str]:
+def show_items(g: Graph, class_name: str) -> None:
     """List the names of all individuals of a class, e.g. show_items(g, "Plant")."""
     names = [label(g, s) for s in _instances(g, _find_class(g, class_name))]
     print(f"{class_name} ({len(names)}): " + ", ".join(names))
-    return names
 
 
 def _prefixes(g: Graph) -> dict[str, str]:
@@ -496,9 +502,10 @@ def _prefixes(g: Graph) -> dict[str, str]:
                 "xsd": "http://www.w3.org/2001/XMLSchema#"}
     bound = {str(ns): p for p, ns in g.namespaces()}
     used = Counter()
+    ontology_iris = set(g.subjects(RDF.type, OWL.Ontology))   # the file's own name, not data
     for s, p, o in g:
         for n in (s, p, o):
-            if isinstance(n, URIRef):
+            if isinstance(n, URIRef) and n not in ontology_iris:
                 m = re.match(r"(.*[#/])[^#/]+$", str(n))
                 if m and not m.group(1).startswith(_STANDARD_NS):
                     used[m.group(1)] += 1
@@ -693,7 +700,7 @@ def show_examples():
         show(f"**Example {i}:** {q}\n```sparql\n{s.strip()}\n```")
 
 
-def ask_ontology(question: str, show_steps: bool = True) -> str:
+def ask_ontology(question: str, show_steps: bool = True):
     """Graph RAG: question -> SPARQL -> facts from the ontology -> answer."""
     res = _require_graph_rag().answer(question)
     _last.update(res)
@@ -706,6 +713,7 @@ def ask_ontology(question: str, show_steps: bool = True) -> str:
         if len(res["facts"]):
             display(res["facts"].head(15))
         show(f"**Step 3 - Answer:** {res['answer']}")
+        return None   # already shown; returning it would make Colab print it twice
     return res["answer"]
 
 
@@ -753,4 +761,4 @@ def launch_chatbot(title: str = "🌿 Ayurveda Knowledge Assistant",
     demo = gr.ChatInterface(fn=respond, title=title, description=description,
                             examples=examples or None)
     demo.launch(share=share)
-    return demo
+    # nothing returned: Colab would otherwise print a long technical description of the app

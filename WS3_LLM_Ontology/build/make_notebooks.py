@@ -185,7 +185,7 @@ An LLM prompt cannot hold whole books, and smaller pieces are easier to match wi
 Chunks **overlap** a little so that sentences cut at the border are not lost.
 """),
     code('''
-chunks = make_chunks(text, chunk_size=500, overlap=100)
+chunks = make_chunks(text, chunk_size=700, overlap=150)
 print(chunks[3])
 '''),
     md("""
@@ -330,7 +330,7 @@ gr.ChatInterface(fn=chat, title="🌿 Ayurveda Assistant").launch(share=True)
 '''),
     md("""
 Open the **public link** (`https://....gradio.live`) on your phone! It works while this notebook is running
-(up to 72 hours).
+(the link is temporary: it stops when the notebook stops, and after about a week at most).
 
 A nicer version with example buttons and a *"How I searched"* section:
 """),
