@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Unmada">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medhya"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Manas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Sattva"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Ojas"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Rosham">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Manas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Rajas"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Ojokshaya">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Ojas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Bala"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Pushti"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Jeevaniya"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Ayushya"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Vayasthapana"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Pushtikara"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Balya"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Rasayana"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Shoka">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Manas"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smritinasa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smriti"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Sattva"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medhya"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Rasayana"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Shankhapushpi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Plant"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smritinasa"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smritihani"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhī-vibhrama"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Chittabhrama"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhṛti-hāni"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Durmana"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Mano-vibhrama"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Kopanam"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Budhibhramsha"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Svarabheda"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Unmada"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Apasmara"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Guduchi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Plant"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Ojokshaya"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Klama"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#hasAction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Gadgadam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Vāk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Brahmi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Plant"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smritinasa"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smriti_bhramsha"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Mathibhramsha"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Budhibhramsha"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Chittabhrama"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhī-vibhrama"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhritikshaya"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhṛti-hāni"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Durmana"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Vishada"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Krodha"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Kopanam"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Mano-vibhrama"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Rosham"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Anavasthita_Citta"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smritihani"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Samjnanasa"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Unmada"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Apasmara"/>
+    <hasAction rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smritiprada"/>
+    <describedIn rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Bhavaprakasha"/>
+    <describedIn rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Charaka_samhita_Sutrasthana_Shadvirechaneeya_4th_chapter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Bala">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Vishada">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Manas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Chitta"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Sattva"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Tamas"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhṛti-hāni">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhriti"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Budhibhramsha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medha"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhi"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Buddhi"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Sattva"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Tamas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medhya"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Tagara">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Plant"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Bhaya"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Bhavaprakasha">
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#ClassicalReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Moorcha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Tamas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Samjna"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smriti">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Durmana">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhriti"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Manas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Sattva"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smriti_bhramsha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smriti"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Mano-vibhrama">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medha"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Manas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Chitta"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Rajas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medhya"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Chittabhrama">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medha"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Buddhi"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Chitta"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Sattva"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Tamas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medhya"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Sattva">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Vacha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Plant"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Pralapa"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhritikshaya"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Tandra"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Mada"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Moorcha"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Samjnanasa"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Avāk"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Vāk-vaiguṇya"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Gadgadam"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Mūkata"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Svarabheda"/>
+    <hasAction rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Vakvishudhi"/>
+    <describedIn rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Charaka_samhita_Sutrasthana_Shadvirechaneeya_4th_chapter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Mandukaparni">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Plant"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smritihani"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Mano-vibhrama"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Shoka"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Rosham"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Anavasthita_Citta"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smritinasa"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Mathibhramsha"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Tandra">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Tamas"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Mada">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Tamas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Samjna"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Action">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Jatamansi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Plant"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Samjnanasa"/>
+    <describedIn rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Charaka_samhita_Sutrasthana_Shadvirechaneeya_4th_chapter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Klama">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Bala"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Pushti"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Balya"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Vayasthapana"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Pushtikara"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Rasayana"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Samjnanasa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Tamas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Samjna"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#describedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhī-vibhrama">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medha"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhi"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medhya"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Tamas">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Balya">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Apasmara">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medhya"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Manas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Sattva"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Ojas"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhritikshaya">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhriti"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Bala"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Mathibhramsha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medha"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medhya"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Chitta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhriti">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Pralapa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhi"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Rajas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Manas"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Ojas">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Krodha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Manas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Rajas"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Pushti">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Pushtikara">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Manas">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Vāk-vaiguṇya">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Vāk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Ayushya">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smritihani">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smriti"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Tamas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medhya"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Rasayana"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Ashwagandha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Plant"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Ojokshaya"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Klama"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Dhritikshaya"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Svara">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#treats">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Kopanam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Manas"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Rajas"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Rasayana">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#disturbs">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Bhaya">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Manas"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Anavasthita_Citta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Chitta"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Rajas"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Mūkata">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Vāk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Buddhi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Rajas">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Jeevaniya">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Avāk">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Vāk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Plant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Medhya">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Yashtimadhu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Plant"/>
+    <treats rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Klama"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Smritiprada">
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Action"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Samjna">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Vāk">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Svarabheda">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PathologicalCondition"/>
+    <disturbs rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Svara"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#ClassicalReference">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Vayasthapana">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#PhysiologicalFunction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Charaka_samhita_Sutrasthana_Shadvirechaneeya_4th_chapter">
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#ClassicalReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Vakvishudhi">
+    <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana#Action"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/medhya-rasayana">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,838 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ay="http://www.siker2026.org/ontology/ayurveda#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Alkaloid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#ChemicalClass"/>
+    <rdfs:label>Alkaloid</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#family">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>family</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Gallic_acid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Gallic acid</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phenolic_compound"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Isoliquiritigenin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Isoliquiritigenin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Flavonoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Plant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Plant</rdfs:label>
+    <rdfs:comment>A medicinal plant used in Ayurveda.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Bark">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#PlantPart"/>
+    <rdfs:label>Bark</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Leaf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#PlantPart"/>
+    <rdfs:label>Leaf</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Shunthi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:label>Shunthi</rdfs:label>
+    <ay:scientificName>Zingiber officinale</ay:scientificName>
+    <ay:englishName>Ginger</ay:englishName>
+    <ay:family>Zingiberaceae</ay:family>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Rhizome"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Indigestion"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Nausea"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Cough"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#C_6-Gingerol"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#C_6-Shogaol"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Zingerone"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Zingiberene"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Berberine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Berberine</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Alkaloid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#C_6-Shogaol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>6-Shogaol</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phenolic_compound"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Bisdemethoxycurcumin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Bisdemethoxycurcumin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phenolic_compound"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Jatamansi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:label>Jatamansi</rdfs:label>
+    <ay:scientificName>Nardostachys jatamansi</ay:scientificName>
+    <ay:englishName>Spikenard</ay:englishName>
+    <ay:family>Caprifoliaceae</ay:family>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Rhizome"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Insomnia"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Anxiety"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Jatamansone"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Nardostachone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Haritaki">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:label>Haritaki</rdfs:label>
+    <ay:scientificName>Terminalia chebula</ay:scientificName>
+    <ay:englishName>Chebulic myrobalan</ay:englishName>
+    <ay:family>Combretaceae</ay:family>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Fruit"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Constipation"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Indigestion"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Rejuvenation"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Chebulagic_acid"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Chebulinic_acid"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Gallic_acid"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Ellagic_acid"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Corilagin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Liquiritin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Liquiritin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Flavonoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Therapeutic use</rdfs:label>
+    <rdfs:comment>A condition the plant is traditionally used for.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#belongsToClass">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>belongs to class</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:range rdf:resource="http://www.siker2026.org/ontology/ayurveda#ChemicalClass"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Ashwagandha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:label>Ashwagandha</rdfs:label>
+    <ay:scientificName>Withania somnifera</ay:scientificName>
+    <ay:englishName>Indian ginseng</ay:englishName>
+    <ay:family>Solanaceae</ay:family>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Root"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Stress"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Fatigue"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Insomnia"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Withaferin_A"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Withanolide_A"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Withanone"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Withanoside_IV"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Glycyrrhizin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Glycyrrhizin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Guduchi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:label>Guduchi</rdfs:label>
+    <ay:scientificName>Tinospora cordifolia</ay:scientificName>
+    <ay:englishName>Heart-leaved moonseed</ay:englishName>
+    <ay:family>Menispermaceae</ay:family>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Stem"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Fever"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Low_immunity"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Rejuvenation"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Berberine"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Palmatine"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Magnoflorine"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Tinosporaside"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Cordifolioside_A"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Piperlongumine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Piperlongumine</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Alkaloid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Stress">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Stress</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Root">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#PlantPart"/>
+    <rdfs:label>Root</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Rhizome">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#PlantPart"/>
+    <rdfs:label>Rhizome</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Neem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:label>Neem</rdfs:label>
+    <ay:scientificName>Azadirachta indica</ay:scientificName>
+    <ay:englishName>Neem</ay:englishName>
+    <ay:family>Meliaceae</ay:family>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Leaf"/>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Bark"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Skin_disorders"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Fever"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Worm_infestation"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Azadirachtin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Nimbin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Nimbidin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Gedunin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Salannin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Quercetin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Tulsi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:label>Tulsi</rdfs:label>
+    <ay:scientificName>Ocimum tenuiflorum</ay:scientificName>
+    <ay:englishName>Holy basil</ay:englishName>
+    <ay:family>Lamiaceae</ay:family>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Leaf"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Cough"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Fever"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Respiratory_disorders"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Stress"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Eugenol"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Ursolic_acid"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Rosmarinic_acid"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Carvacrol"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Linalool"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Apigenin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Luteolin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Orientin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Low_immunity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Low immunity</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Palmatine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Palmatine</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Alkaloid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Piperine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Piperine</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Alkaloid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Brahmi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:label>Brahmi</rdfs:label>
+    <ay:scientificName>Bacopa monnieri</ay:scientificName>
+    <ay:englishName>Water hyssop</ay:englishName>
+    <ay:family>Plantaginaceae</ay:family>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Whole_plant"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Memory_loss"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Anxiety"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Epilepsy"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Bacoside_A"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Bacopaside_I"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Betulinic_acid"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Luteolin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Apigenin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Mandukaparni">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:label>Mandukaparni</rdfs:label>
+    <ay:scientificName>Centella asiatica</ay:scientificName>
+    <ay:englishName>Indian pennywort</ay:englishName>
+    <ay:family>Apiaceae</ay:family>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Whole_plant"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Memory_loss"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Wounds"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Anxiety"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Asiaticoside"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Madecassoside"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Asiatic_acid"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Quercetin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Kaempferol"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Pippali">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:label>Pippali</rdfs:label>
+    <ay:scientificName>Piper longum</ay:scientificName>
+    <ay:englishName>Long pepper</ay:englishName>
+    <ay:family>Piperaceae</ay:family>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Fruit"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Cough"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Asthma"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Indigestion"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Piperine"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Piperlongumine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#hasPhytochemical">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>has phytochemical</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:range rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Tannin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#ChemicalClass"/>
+    <rdfs:label>Tannin</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Luteolin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Luteolin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Flavonoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Speech_disorders">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Speech disorders</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Terpenoid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#ChemicalClass"/>
+    <rdfs:label>Terpenoid</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Corilagin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Corilagin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Tannin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Whole_plant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#PlantPart"/>
+    <rdfs:label>Whole plant</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Asthma">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Asthma</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Yashtimadhu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:label>Yashtimadhu</rdfs:label>
+    <ay:scientificName>Glycyrrhiza glabra</ay:scientificName>
+    <ay:englishName>Licorice</ay:englishName>
+    <ay:family>Fabaceae</ay:family>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Root"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Cough"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Hoarseness_of_voice"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Hyperacidity"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Fatigue"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Glycyrrhizin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Glabridin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Liquiritin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Isoliquiritigenin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Memory_loss">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Memory loss</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Jatamansone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Jatamansone</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Tinosporaside">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Tinosporaside</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Asiaticoside">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Asiaticoside</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#hasTherapeuticUse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>has therapeutic use</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:range rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Azadirachtin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Azadirachtin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Zingerone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Zingerone</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phenolic_compound"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Scopoletin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Scopoletin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phenolic_compound"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#hasUsedPart">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>has used part</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:range rdf:resource="http://www.siker2026.org/ontology/ayurveda#PlantPart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Bacopaside_I">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Bacopaside I</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#C_6-Gingerol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>6-Gingerol</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phenolic_compound"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Haridra">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:label>Haridra</rdfs:label>
+    <ay:scientificName>Curcuma longa</ay:scientificName>
+    <ay:englishName>Turmeric</ay:englishName>
+    <ay:family>Zingiberaceae</ay:family>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Rhizome"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Inflammation"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Wounds"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Skin_disorders"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Curcumin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Demethoxycurcumin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Bisdemethoxycurcumin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#ar-Turmerone"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Zingiberene"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Amalaki">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:label>Amalaki</rdfs:label>
+    <ay:scientificName>Phyllanthus emblica</ay:scientificName>
+    <ay:englishName>Indian gooseberry</ay:englishName>
+    <ay:family>Phyllanthaceae</ay:family>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Fruit"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Hyperacidity"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Indigestion"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Rejuvenation"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Gallic_acid"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Ellagic_acid"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Quercetin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Kaempferol"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Emblicanin_A"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Corilagin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Linalool">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Linalool</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Insomnia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Insomnia</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Betulinic_acid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Betulinic acid</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#scientificName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>scientific name</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Withaferin_A">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Withaferin A</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Steroidal_lactone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Nardostachone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Nardostachone</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Convolamine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Convolamine</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Alkaloid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Bacoside_A">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Bacoside A</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Salannin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Salannin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Vacha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:label>Vacha</rdfs:label>
+    <ay:scientificName>Acorus calamus</ay:scientificName>
+    <ay:englishName>Sweet flag</ay:englishName>
+    <ay:family>Acoraceae</ay:family>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Rhizome"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Speech_disorders"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Memory_loss"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Epilepsy"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#beta-Asarone"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#alpha-Asarone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Asiatic_acid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Asiatic acid</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Orientin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Orientin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Flavonoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Flavonoid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#ChemicalClass"/>
+    <rdfs:label>Flavonoid</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Nimbidin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Nimbidin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Gedunin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Gedunin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Apigenin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Apigenin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Flavonoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Phytochemical">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Phytochemical</rdfs:label>
+    <rdfs:comment>A chemical compound found in a plant.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Ursolic_acid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Ursolic acid</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Respiratory_disorders">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Respiratory disorders</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Phenolic_compound">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#ChemicalClass"/>
+    <rdfs:label>Phenolic compound</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Eugenol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Eugenol</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phenolic_compound"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#PlantPart">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Plant part</rdfs:label>
+    <rdfs:comment>A part of the plant used as medicine, e.g. root.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Stem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#PlantPart"/>
+    <rdfs:label>Stem</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Rosmarinic_acid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Rosmarinic acid</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phenolic_compound"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Indigestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Indigestion</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#ar-Turmerone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>ar-Turmerone</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Ellagic_acid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Ellagic acid</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phenolic_compound"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Zingiberene">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Zingiberene</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Wounds">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Wounds</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Fruit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#PlantPart"/>
+    <rdfs:label>Fruit</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Quercetin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Quercetin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Flavonoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Madecassoside">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Madecassoside</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Demethoxycurcumin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Demethoxycurcumin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phenolic_compound"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Worm_infestation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Worm infestation</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#beta-Asarone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>beta-Asarone</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phenolic_compound"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Nimbin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Nimbin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Cough">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Cough</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Cordifolioside_A">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Cordifolioside A</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Withanone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Withanone</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Steroidal_lactone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Curcumin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Curcumin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phenolic_compound"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Magnoflorine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Magnoflorine</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Alkaloid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>SIKER 2026 Ayurveda sample ontology</rdfs:label>
+    <rdfs:comment>Teaching sample: medicinal plants, phytochemicals, plant parts and therapeutic uses, modelled after IMPPAT. Verify data against IMPPAT.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#ChemicalClass">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Chemical class</rdfs:label>
+    <rdfs:comment>A group of phytochemicals, e.g. flavonoid.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#alpha-Asarone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>alpha-Asarone</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phenolic_compound"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Carvacrol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Carvacrol</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Terpenoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Shankhapushpi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:label>Shankhapushpi</rdfs:label>
+    <ay:scientificName>Convolvulus pluricaulis</ay:scientificName>
+    <ay:englishName>Shankhapushpi</ay:englishName>
+    <ay:family>Convolvulaceae</ay:family>
+    <ay:hasUsedPart rdf:resource="http://www.siker2026.org/ontology/ayurveda#Whole_plant"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Memory_loss"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Anxiety"/>
+    <ay:hasTherapeuticUse rdf:resource="http://www.siker2026.org/ontology/ayurveda#Insomnia"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Scopoletin"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Kaempferol"/>
+    <ay:hasPhytochemical rdf:resource="http://www.siker2026.org/ontology/ayurveda#Convolamine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Fever">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Fever</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Fatigue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Fatigue</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Epilepsy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Epilepsy</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Withanoside_IV">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Withanoside IV</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Steroidal_lactone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Steroidal_lactone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#ChemicalClass"/>
+    <rdfs:label>Steroidal lactone</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Glabridin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Glabridin</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Flavonoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Anxiety">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Anxiety</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#englishName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>english name</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.siker2026.org/ontology/ayurveda#Plant"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Hoarseness_of_voice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Hoarseness of voice</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Emblicanin_A">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Emblicanin A</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Tannin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Constipation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Constipation</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Hyperacidity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Hyperacidity</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Kaempferol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Kaempferol</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Flavonoid"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Withanolide_A">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Withanolide A</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Steroidal_lactone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Chebulagic_acid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Chebulagic acid</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Tannin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Skin_disorders">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Skin disorders</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Rejuvenation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Rejuvenation</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Chebulinic_acid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#Phytochemical"/>
+    <rdfs:label>Chebulinic acid</rdfs:label>
+    <ay:belongsToClass rdf:resource="http://www.siker2026.org/ontology/ayurveda#Tannin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Inflammation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Inflammation</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.siker2026.org/ontology/ayurveda#Nausea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.siker2026.org/ontology/ayurveda#TherapeuticUse"/>
+    <rdfs:label>Nausea</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>
