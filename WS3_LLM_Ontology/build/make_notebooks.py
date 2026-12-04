@@ -4,14 +4,14 @@ Generates the two Colab notebooks for SIKER 2026 WS3:
   WS3_Template.ipynb  - "build your own prototype" template
 
 Run:  .venv/bin/python build/make_notebooks.py
-Edit REPO below once the GitHub repository exists.
+REPO = raw-file address of this folder on GitHub (change the branch to main after merging).
 """
 from pathlib import Path
 
 import nbformat as nbf
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO = "https://raw.githubusercontent.com/CHANGE-ME/siker2026-ws3/main"
+REPO = "https://raw.githubusercontent.com/CLC-Lab-IIITK/SIKER2026/ws3-llm-ontology/WS3_LLM_Ontology"
 
 EXAMPLES_SRC = (ROOT / "build" / "examples.py").read_text().split('"""', 2)[2].strip()
 
