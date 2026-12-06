@@ -159,7 +159,10 @@ LLMs always produce an answer, even when they do not know. Ask for precise facts
 show(ask_llm("List all phytochemicals of Tulsi recorded in the IMPPAT database, with their IMPPAT IDs."))
 '''),
     md("""
-The answer *sounds* confident, but **we cannot check where it came from**, and IDs or names may be invented.
+Look closely at the answer. The model may **invent IMPPAT IDs**, or it may say it has no access to IMPPAT
+and still give a list, sometimes with a **made-up website address** (the real IMPPAT is at
+`cb.imsc.res.in/imppat`). Run the cell again and the answer can change.
+Either way, **we cannot check where the answer came from**.
 For research, healthcare or teaching we need answers **based on evidence**.
 
 💡 **Solution: Retrieval-Augmented Generation (RAG)** - first *retrieve* trusted facts, then *augment*
