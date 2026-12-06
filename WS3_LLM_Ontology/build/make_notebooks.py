@@ -38,8 +38,8 @@ if IN_COLAB:
     os.makedirs("data", exist_ok=True)
     if "CHANGE-ME" not in REPO:   # download the course files from GitHub
         !wget -q -N {{REPO}}/siker_helpers.py
-        !wget -q -N -P data {{REPO}}/data/ayurveda_sample.owl {{REPO}}/data/ayurveda_plants.pdf
-    for f in ("ayurveda_sample.owl", "ayurveda_plants.pdf"):   # files uploaded by hand
+        !wget -q -N -P data {{REPO}}/data/ayurveda_sample.owl {{REPO}}/data/ayurveda_plants.pdf {{REPO}}/data/day1_plant_information.rdf
+    for f in ("ayurveda_sample.owl", "ayurveda_plants.pdf", "day1_plant_information.rdf"):   # files uploaded by hand
         if os.path.exists(f) and not os.path.exists(f"data/{{f}}"):
             os.rename(f, f"data/{{f}}")
     if not os.path.exists("siker_helpers.py"):
@@ -249,7 +249,8 @@ check_ontology(g)
     code('show_items(g, "Plant")'),
     md("""
 ✏️ **Try it with your Day 1 ontology:** upload your `.owl` file (📁 folder icon on the left), put its name
-below and run. *(If it fails: in Protégé use File → Save as → RDF/XML Syntax.)*
+below and run. *(Desktop Protégé: File → Save as → RDF/XML Syntax. WebProtégé: Home → your project's menu →
+Download → RDF/XML; you can upload the downloaded .zip as it is.)*
 """),
     code('''
 # my_g = load_ontology("my_ontology.owl")
@@ -348,6 +349,24 @@ launch_chatbot(
 ---
 ## Part 5 · Your own prototype
 
+### 5.1 From Day 1 to Day 2: the same code on the Day 1 ontology
+Yesterday you built an ontology from the **IMPPAT plant dataset** in WebProtégé / Protégé
+(plants, families, common names, synonyms, systems of medicine).
+Let's ask it questions with **exactly the same Graph RAG code**, and this time with **no examples** at all:
+the LLM only sees the schema of the ontology.
+"""),
+    code('''
+day1 = load_ontology("data/day1_plant_information.rdf")
+check_ontology(day1)
+setup_graph_rag(day1, examples=[], topic="medicinal plants from IMPPAT (Day 1 ontology)")
+ask_ontology("Which systems of medicine use Abrus precatorius?")
+'''),
+    md("""
+✏️ **Try it:** *"What is the family of Abelmoschus esculentus?"* or *"What are the synonymous names of Abrus precatorius?"*
+"""),
+    code('ask_ontology("What is the family of Abelmoschus esculentus?")'),
+    md("""
+### 5.2 Now your own ontology
 Open the **template notebook** (link shared by the instructor). You only edit **one cell**:
 
 ```python
@@ -386,7 +405,8 @@ Build a chatbot for **your own ontology** in 4 steps. You only need to edit **St
     code("setup_llm()"),
     md("""
 ## Step 2 · ✏️ Edit here
-1. Upload your ontology using the 📁 folder icon on the left (save it from Protégé as **RDF/XML**).
+1. Upload your ontology using the 📁 folder icon on the left (save it from Protégé as **RDF/XML**;
+   a WebProtégé **.zip** download can be uploaded as it is).
 2. Change the values below.
 """),
     code('''
@@ -426,7 +446,8 @@ launch_chatbot(title=CHATBOT_TITLE, description=f"Answers about {TOPIC}, from my
 | Problem | Fix |
 |---|---|
 | *No Gemini key found* | 🔑 Secrets → name must be exactly `GEMINI_API_KEY`, *Notebook access* on |
-| *OWL/XML format* | Protégé → File → Save as → **RDF/XML Syntax** |
+| *OWL/XML format* | Protégé → File → Save as → **RDF/XML Syntax**. WebProtégé: download again and pick **RDF/XML** |
+| *Can't find Download in WebProtégé* | It is on the **Home** page: the menu on your project's row → Download |
 | *File not found* | Re-upload the file (files are deleted when Colab restarts) and check the name |
 | Answer says *could not find* | Check the fact exists in Protégé; check labels; add an example with `keep_example()` |
 | *Free limit reached* | Wait one minute, or add a `GROQ_API_KEY` secret as backup |

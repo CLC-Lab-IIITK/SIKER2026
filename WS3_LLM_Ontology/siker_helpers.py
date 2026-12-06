@@ -364,10 +364,28 @@ _STANDARD_NS = ("http://www.w3.org/1999/02/22-rdf-syntax-ns#",
                 "http://www.w3.org/2004/02/skos/core#")
 
 
+def _unzip_ontology(path: str) -> str:
+    """WebProtégé downloads a .zip: take the ontology file out of it."""
+    import zipfile
+    with zipfile.ZipFile(path) as z:
+        names = [n for n in z.namelist() if n.lower().endswith((".owl", ".rdf", ".ttl", ".xml", ".n3", ".nt", ".jsonld"))
+                 and not n.startswith("__MACOSX")]
+        if not names:
+            raise FriendlyError(f"No ontology file (.owl / .rdf / .ttl) found inside {os.path.basename(path)}.")
+        if len(names) > 1:
+            print(f"ℹ️ The zip has {len(names)} files, using {names[0]}")
+        out_dir = os.path.splitext(path)[0] + "_unzipped"
+        z.extract(names[0], out_dir)
+    print(f"📦 Unzipped {os.path.basename(path)} -> {names[0]}")
+    return os.path.join(out_dir, names[0])
+
+
 def load_ontology(path: str) -> Graph:
-    """Load an ontology file (.owl / .rdf / .ttl) saved from Protégé."""
+    """Load an ontology file (.owl / .rdf / .ttl, or the .zip that WebProtégé downloads)."""
     if not os.path.exists(path):
         raise FriendlyError(f"File not found: {path}. Upload it using the folder icon on the left.")
+    if path.lower().endswith(".zip"):
+        path = _unzip_ontology(path)
     with open(path, "rb") as f:
         head = f.read(2000).decode("utf-8", "ignore")
     if re.search(r"<Ontology\b", head) and "<rdf:RDF" not in head:

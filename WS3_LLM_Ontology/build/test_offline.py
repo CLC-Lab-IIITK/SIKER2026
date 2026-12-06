@@ -84,4 +84,23 @@ except sh.FriendlyError as e:
 finally:
     bad.unlink()
 
+# --- WebProtégé-style .zip is unzipped and loaded ---------------------------
+import shutil, tempfile, zipfile  # noqa: E401,E402
+tmp = Path(tempfile.mkdtemp())
+try:
+    zpath = tmp / "Test-ontologies-owl-REVISION-HEAD.zip"
+    with zipfile.ZipFile(zpath, "w") as z:
+        z.write(ROOT / "data" / "ayurveda_sample.owl", "Test-ontologies-owl-REVISION-HEAD/root-ontology.owl")
+    gz = sh.load_ontology(str(zpath))
+    assert len(gz) == len(g), "zip should load the same ontology"
+    print("Zip loading OK")
+finally:
+    shutil.rmtree(tmp)
+
+# --- Day 1 ontology (from the Day 1 repo folder) loads and gets labels -----
+d1 = sh.load_ontology(str(ROOT / "data" / "day1_plant_information.rdf"))
+names = {sh.label(d1, s) for s in sh._instances(d1, sh._find_class(d1, "Plant"))}
+assert names == {"Abelmoschus esculentus", "Abrus precatorius"}, names
+print("Day 1 ontology OK:", sorted(names))
+
 print("\nALL OFFLINE TESTS PASSED")
