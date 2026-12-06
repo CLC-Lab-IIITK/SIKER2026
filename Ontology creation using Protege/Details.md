@@ -5,3 +5,5 @@ The dataset used is the first file in - https://cb.imsc.res.in/imppat/download (
 An ontology was created using this dataset and two corresponding Knowledge graphs have also been created using this data. They have been uploaded to the repo.
 
 A tutorial document on creation of the ontology using Webprotege and querying it, as well as visualising and querying the ontology using Desktop version of Protege has been uploaded.
+
+A code on automatically creating multiple knowledge graphs from the dataset is also provided.
