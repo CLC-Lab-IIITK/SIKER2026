@@ -386,6 +386,13 @@ def load_ontology(path: str) -> Graph:
         raise FriendlyError(f"File not found: {path}. Upload it using the folder icon on the left.")
     if path.lower().endswith(".zip"):
         path = _unzip_ontology(path)
+    if os.path.isdir(path):   # the unzipped folder was given instead of the file inside it
+        found = sorted(os.path.join(root, f) for root, _, files in os.walk(path) for f in files
+                       if f.lower().endswith((".owl", ".rdf", ".ttl", ".xml", ".n3", ".nt", ".jsonld")))
+        if not found:
+            raise FriendlyError(f"{path} is a folder with no ontology file (.owl / .rdf / .ttl) inside.")
+        print(f"📂 {os.path.basename(path)} is a folder, using the file inside it: {os.path.basename(found[0])}")
+        path = found[0]
     with open(path, "rb") as f:
         head = f.read(2000).decode("utf-8", "ignore")
     if re.search(r"<Ontology\b", head) and "<rdf:RDF" not in head:
