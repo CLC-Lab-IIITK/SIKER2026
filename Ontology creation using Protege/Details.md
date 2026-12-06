@@ -6,4 +6,4 @@ An ontology was created using this dataset and two corresponding Knowledge graph
 
 A tutorial document on creation of the ontology using Webprotege and querying it, as well as visualising and querying the ontology using Desktop version of Protege has been uploaded.
 
-A code on automatically creating multiple knowledge graphs from the dataset is also provided.
+A code on automatically creating multiple knowledge graphs from the dataset is also provided. These details are present in the CSV_to_RDF_conversion_using_python repo
