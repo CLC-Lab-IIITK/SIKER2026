@@ -1,0 +1,339 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63/"
+     xml:base="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-63="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#belongsToGroup -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#belongsToGroup">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Plant"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Group"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#belongsToIUCNCategory -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#belongsToIUCNCategory">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Plant"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#IUCNCategory"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#consistsOfFamily -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#consistsOfFamily">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Kingdom"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Family"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#consistsOfPlant -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#consistsOfPlant">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Family"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Plant"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#hasCommonName -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#hasCommonName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Plant"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Commonname"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#hasIdentifier -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#hasIdentifier">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Plant"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Identifier"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#hasSynonymousName -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#hasSynonymousName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Plant"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Synonymousname"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#isUsedIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#isUsedIn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Plant"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Systemofmedicine"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Commonname -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Commonname"/>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Family -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Family"/>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Group -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Group"/>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#IUCNCategory -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#IUCNCategory"/>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Identifier -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Identifier"/>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Kingdom -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Kingdom"/>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Plant -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Plant"/>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Synonymousname -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Synonymousname"/>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Systemofmedicine -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Systemofmedicine"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Abelmoschus_esculentus -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Abelmoschus_esculentus">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Plant"/>
+        <untitled-ontology-63:belongsToGroup rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Angiosperms"/>
+        <untitled-ontology-63:hasCommonName rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Ladies_finger"/>
+        <untitled-ontology-63:hasSynonymousName rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Hibiscus_esculentus"/>
+        <untitled-ontology-63:isUsedIn rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Ayurveda"/>
+        <untitled-ontology-63:isUsedIn rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Siddha"/>
+        <untitled-ontology-63:isUsedIn rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Unani"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Abies_precatorius -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Abies_precatorius">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Synonymousname"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Abrus_precatorious -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Abrus_precatorious">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Synonymousname"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Abrus_precatorius -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Abrus_precatorius">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Plant"/>
+        <untitled-ontology-63:belongsToGroup rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Angiosperms"/>
+        <untitled-ontology-63:hasCommonName rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Rosary_pea"/>
+        <untitled-ontology-63:hasIdentifier rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#IMPPAT3_PLTID000008"/>
+        <untitled-ontology-63:hasSynonymousName rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Abies_precatorius"/>
+        <untitled-ontology-63:hasSynonymousName rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Abrus_precatorious"/>
+        <untitled-ontology-63:isUsedIn rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Ayurveda"/>
+        <untitled-ontology-63:isUsedIn rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Homeopathy"/>
+        <untitled-ontology-63:isUsedIn rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Siddha"/>
+        <untitled-ontology-63:isUsedIn rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Sowa_Rigpa"/>
+        <untitled-ontology-63:isUsedIn rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Unani"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Angiosperms -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Angiosperms">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Group"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Ayurveda -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Ayurveda">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Systemofmedicine"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Hibiscus_esculentus -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Hibiscus_esculentus">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Synonymousname"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Homeopathy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Homeopathy">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Systemofmedicine"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#IMPPAT3_PLTID000001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#IMPPAT3_PLTID000001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Identifier"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#IMPPAT3_PLTID000008 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#IMPPAT3_PLTID000008">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Identifier"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Ladies_finger -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Ladies_finger">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Commonname"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Leguminosae -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Leguminosae">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Family"/>
+        <untitled-ontology-63:consistsOfPlant rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Abrus_precatorius"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Malvaceae -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Malvaceae">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Family"/>
+        <untitled-ontology-63:consistsOfPlant rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Abelmoschus_esculentus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Plantae -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Plantae">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Kingdom"/>
+        <untitled-ontology-63:consistsOfFamily rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Leguminosae"/>
+        <untitled-ontology-63:consistsOfFamily rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Malvaceae"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Rosary_pea -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Rosary_pea">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Commonname"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Siddha -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Siddha">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Systemofmedicine"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Sowa_Rigpa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Sowa_Rigpa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Systemofmedicine"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Unani -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Unani">
+        <rdf:type rdf:resource="http://www.semanticweb.org/navne/ontologies/2026/11/untitled-ontology-63#Systemofmedicine"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
