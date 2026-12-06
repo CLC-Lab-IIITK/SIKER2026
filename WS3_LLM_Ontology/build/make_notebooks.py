@@ -34,7 +34,12 @@ import os, sys
 IN_COLAB = "google.colab" in sys.modules
 if IN_COLAB:
     print("⏳ Installing libraries...")
-    !pip -q install rdflib chromadb pypdf gradio google-genai sentence-transformers > /dev/null
+    import subprocess   # pip's warnings about Colab's other libraries are hidden; only a real failure is shown
+    r = subprocess.run([sys.executable, "-m", "pip", "install", "-q", "rdflib", "chromadb", "pypdf", "gradio",
+                        "google-genai", "sentence-transformers"], capture_output=True, text=True)
+    if r.returncode != 0:
+        print(r.stderr[-1500:])
+        raise SystemExit("❌ Installing the libraries failed. Check the internet connection and run this cell again.")
     os.makedirs("data", exist_ok=True)
     if "CHANGE-ME" not in REPO:   # download the course files from GitHub
         !wget -q -N {{REPO}}/siker_helpers.py
