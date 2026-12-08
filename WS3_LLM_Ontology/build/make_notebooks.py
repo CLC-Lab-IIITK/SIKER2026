@@ -327,21 +327,7 @@ fix the query (up to 2 times).
 ## Part 4 · A chatbot web app with Gradio
 
 **Gradio** turns a Python function into a web page. Our Graph RAG function is the *brain*;
-Gradio gives it a *face*. The whole UI is 3 lines:
-"""),
-    code('''
-import gradio as gr
-
-def chat(message, history):
-    return ask_ontology(message, show_steps=False)
-
-gr.ChatInterface(fn=chat, title="🌿 Ayurveda Assistant").launch(share=True)
-'''),
-    md("""
-Open the **public link** (`https://....gradio.live`) on your phone! It works while this notebook is running
-(the link is temporary: it stops when the notebook stops, and after about a week at most).
-
-A nicer version with example buttons and a *"How I searched"* section:
+Gradio gives it a *face*: a chat page with example buttons and a *"How I searched"* section.
 """),
     code('''
 launch_chatbot(
@@ -351,6 +337,10 @@ launch_chatbot(
               "What are the phytochemicals of Ashwagandha?"],
 )
 '''),
+    md("""
+Open the **public link** (`https://....gradio.live`) on your phone! It works while this notebook is running
+(the link is temporary: it stops when the notebook stops, and after about a week at most).
+"""),
 
     # ---------------------------------------------------------------- Part 5
     md("""
